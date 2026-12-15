@@ -6,6 +6,8 @@ FujiFloppy turns a compatible FujiNet into a dedicated, offline ATR disk-image l
 
 FujiFloppy is an independent derivative of [FujiNet](https://github.com/FujiNetWIFI/fujinet-firmware), based on firmware v1.6.1 (`d7a5b2faac61a7889874849bf5db6f82718e42c1`). Its native 6502 menu is embedded in the ESP32 flash filesystem. **Thanks FujiNet Team!** The [A8PicoCart](https://github.com/robinhedwards/A8PicoCart) inspired the simple menu experience.
 
+This was vibe coded. Turn back now!
+
 ## Features
 
 - Automatic startup into FujiFloppy, without an intermediate mount-and-boot screen.
